@@ -9,7 +9,7 @@
   "env": {
     "APP_ENV": "production",
     "APP_DEBUG": "false",
-    "APP_URL": "https://dailynote-api.vercel.app",
+  "APP_URL": "https://tamodul10707012400005.vercel.app",
     "APP_CONFIG_CACHE": "/tmp/config.php",
     "APP_STORAGE": "/tmp",
     "VIEW_COMPILED_PATH": "/tmp/views",
